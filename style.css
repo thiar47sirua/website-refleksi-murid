@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.judul {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ================= OVERLAY FORM ================= */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.form-box {
+  background: #41d5fa;
+  padding: 200px;
+  width: 600px;
+  border-radius: 40px;
+  text-align: center;
+}
+
+.form-box input {
+  width: 95%;
+  padding: 15px;
+  margin: 15px 0 25px 0;
+  font-size: 16px;
+}
+
+.emoji-container {
+  display: flex;
+  justify-content: space-around;
+  font-size: 90px;
+  margin: 30px 0;
+}
+
+.emoji {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.emoji.selected {
+  transform: scale(1.2);
+  border-bottom: 4px solid #2e7d32;
+}
+
+.btn-simpan {
+  width: 100%;
+  padding: 12px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= TABEL HASIL ================= */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  background: #ffffff;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #eeeeee;
+}
+
+/* ================= TOMBOL SELESAI ================= */
+.btn-selesai {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 14px 22px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 2000; /* PENTING agar tidak tertutup overlay */
+}

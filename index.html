@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Refleksi Pembelajaran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="judul">Refleksi Pembelajaran</h1>
+
+  <!-- MUSIK LATAR -->
+  <audio id="bgMusic" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung audio.
+  </audio>
+
+  <!-- FORM INPUT (OVERLAY) -->
+  <div class="overlay" id="overlay">
+    <div class="form-box">
+      <h2>BAGAIMANA PEMBELAJARAN KITA HARI INI</h2>
+
+      <label>Isi Nama</label>
+      <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+      <p>Pilih perasaan setelah pembelajaran:</p>
+      <div class="emoji-container">
+        <span class="emoji" data-emoji="😊">😊</span>
+        <span class="emoji" data-emoji="😁">😁</span>
+        <span class="emoji" data-emoji="😢">😢</span>
+        <span class="emoji" data-emoji="😄">😄</span>
+      </div>
+
+      <button class="btn-simpan" id="simpan">Simpan</button>
+    </div>
+  </div>
+
+  <!-- HASIL REKAP -->
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Siswa</th>
+          <th>Refleksi</th>
+        </tr>
+      </thead>
+      <tbody id="tabelRefleksi"></tbody>
+    </table>
+  </div>
+
+  <!-- TOMBOL SELESAI -->
+  <button class="btn-selesai" id="selesai">Selesai</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
